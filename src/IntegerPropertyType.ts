@@ -1,7 +1,7 @@
 import type {ScalarPropertyType} from "./ScalarPropertyType";
 
 /**
- * Represents a whole number without fractional components.
+ * A whole number without a fractional part.
  */
 export interface IntegerPropertyType extends ScalarPropertyType {
     type: "integer"

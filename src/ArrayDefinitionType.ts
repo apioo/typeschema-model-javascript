@@ -1,7 +1,7 @@
 import type {CollectionDefinitionType} from "./CollectionDefinitionType";
 
 /**
- * Represents an ordered list of elements where every item conforms to the same schema.
+ * An ordered list where all items have the same type.
  */
 export interface ArrayDefinitionType extends CollectionDefinitionType {
     type: "array"

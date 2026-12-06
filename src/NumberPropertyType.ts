@@ -1,7 +1,7 @@
 import type {ScalarPropertyType} from "./ScalarPropertyType";
 
 /**
- * Represents a numeric value, including floating-point and decimal numbers.
+ * A number which can have a fractional part (floating-point or decimal).
  */
 export interface NumberPropertyType extends ScalarPropertyType {
     type: "number"

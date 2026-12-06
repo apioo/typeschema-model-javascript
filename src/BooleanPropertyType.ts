@@ -1,7 +1,7 @@
 import type {ScalarPropertyType} from "./ScalarPropertyType";
 
 /**
- * Represents a boolean true or false value.
+ * A boolean value: true or false.
  */
 export interface BooleanPropertyType extends ScalarPropertyType {
     type: "boolean"

@@ -10,7 +10,7 @@ import type {ReferencePropertyType} from "./ReferencePropertyType";
 import type {StringPropertyType} from "./StringPropertyType";
 
 /**
- * The abstract base type for properties that define inline collections (maps or arrays).
+ * The abstract base type for map and array properties, which are declared directly at the property instead of as a separate definition.
  */
 export interface CollectionPropertyType extends PropertyType {
     schema?: AnyPropertyType|ArrayPropertyType|BooleanPropertyType|GenericPropertyType|IntegerPropertyType|MapPropertyType|NumberPropertyType|ReferencePropertyType|StringPropertyType

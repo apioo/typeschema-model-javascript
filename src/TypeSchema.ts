@@ -4,7 +4,7 @@ import type {MapDefinitionType} from "./MapDefinitionType";
 import type {StructDefinitionType} from "./StructDefinitionType";
 
 /**
- * The root document object containing namespace imports, type definitions, and the root entry point.
+ * The top-level object of a TypeSchema document. It contains the imports, the definitions and the name of the root definition.
  */
 export interface TypeSchema {
     definitions?: Record<string, ArrayDefinitionType|MapDefinitionType|StructDefinitionType>

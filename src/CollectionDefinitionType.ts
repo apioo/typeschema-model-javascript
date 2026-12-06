@@ -13,7 +13,7 @@ import type {ReferencePropertyType} from "./ReferencePropertyType";
 import type {StringPropertyType} from "./StringPropertyType";
 
 /**
- * The abstract base type for collection definitions that contain multiple elements of a uniform type.
+ * The abstract base type for map and array definitions, which contain any number of values of the same type.
  */
 export interface CollectionDefinitionType extends DefinitionType {
     schema?: AnyPropertyType|ArrayPropertyType|BooleanPropertyType|GenericPropertyType|IntegerPropertyType|MapPropertyType|NumberPropertyType|ReferencePropertyType|StringPropertyType

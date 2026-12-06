@@ -1,7 +1,7 @@
 import type {CollectionPropertyType} from "./CollectionPropertyType";
 
 /**
- * Represents a property containing a key-value map where all values share the same schema.
+ * A property which holds a map (dictionary) with arbitrary string keys, where all values have the same type.
  */
 export interface MapPropertyType extends CollectionPropertyType {
     type: "map"

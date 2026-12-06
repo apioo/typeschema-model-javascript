@@ -1,7 +1,7 @@
 import type {ScalarPropertyType} from "./ScalarPropertyType";
 
 /**
- * Represents a sequence of characters, with optional formatting rules.
+ * A text value, optionally with a specific format.
  */
 export interface StringPropertyType extends ScalarPropertyType {
     type: "string"

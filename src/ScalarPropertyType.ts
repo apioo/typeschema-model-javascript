@@ -5,7 +5,7 @@ import type {StringPropertyType} from "./StringPropertyType";
 import type {PropertyType} from "./PropertyType";
 
 /**
- * The abstract base type for simple scalar value properties (strings, integers, numbers, booleans).
+ * The abstract base type for properties which hold a single simple value: string, integer, number or boolean.
  */
 export interface ScalarPropertyType extends PropertyType {
 }

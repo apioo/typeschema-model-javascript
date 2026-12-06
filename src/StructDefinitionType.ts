@@ -11,7 +11,7 @@ import type {NumberPropertyType} from "./NumberPropertyType";
 import type {StringPropertyType} from "./StringPropertyType";
 
 /**
- * Represents an object with a fixed set of properties (such as a class or record). Supports inheritance and explicit property typing.
+ * An object with a fixed set of named properties, like a class or record. Each property has its own type, and a struct can inherit properties from a parent struct.
  */
 export interface StructDefinitionType extends DefinitionType {
     type: "struct"

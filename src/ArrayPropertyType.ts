@@ -1,7 +1,7 @@
 import type {CollectionPropertyType} from "./CollectionPropertyType";
 
 /**
- * Represents a property containing a list of items that share the same schema.
+ * A property which holds an ordered list where all items have the same type.
  */
 export interface ArrayPropertyType extends CollectionPropertyType {
     type: "array"
